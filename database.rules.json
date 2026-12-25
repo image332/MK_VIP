@@ -1,0 +1,7 @@
+{
+  "rules": {
+    "expiry": {
+      "config": { ".read": true, ".write": true }
+    }
+  }
+}
